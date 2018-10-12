@@ -30,7 +30,7 @@ explanation for each one of them.
 List of supported *n* parameters for the SGR command:
 
   n   | Meaning
-------|------------------------------------------ 
+-----:|------------------------------------------ 
   0   | Reset attributes
   7   | Reverse video (swap fg/bg colors)
  30   | Set foreground color: black
