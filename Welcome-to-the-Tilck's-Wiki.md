@@ -1,5 +1,3 @@
-# Welcome to the Tilck's Wiki!
-
 Pages:
 * [Linux compatibility: list of supported syscalls]
 * [Console: list of supported escape sequences]
