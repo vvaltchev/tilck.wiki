@@ -81,16 +81,16 @@ By running the same binary as compiled for `Tilck` (32-bit ELF, arch: i686) both
 `Linux` and on two machines, we got the following results:
 
 ### Linux (Dell XPS 13" 9360)
-![Linux console on a Dell XPS 13" machine](https://vvaltchev.github.io/tilck_wiki/console_perf/dell_linux.jpg)
+[[console_perf/dell_linux.jpg]]
 
 ### Linux (Lenovo Ideapad 700)
-![Linux console on a Lenovo Ideapad 700 machine](https://vvaltchev.github.io/tilck_wiki/console_perf/lenovo_linux.jpg)
+[[console_perf/lenovo_linux.jpg]]
 
 ### Tilck (Dell XPS 13" 9360)
-![Tilck console on a Dell XPS 13" machine](https://vvaltchev.github.io/tilck_wiki/console_perf/dell_tilck.jpg)
+[[console_perf/dell_tilck.jpg]]
 
 ### Tilck (Lenovo Ideapad 700)
-![Tilck console on a Lenovo Ideapad 700 machine](https://vvaltchev.github.io/tilck_wiki/console_perf/lenovo_tilck.jpg)
+[[console_perf/lenovo_tilck.jpg]]
 
 ### Summarizing the avg. per-character cost (cycles)
 
