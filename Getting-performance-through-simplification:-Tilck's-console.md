@@ -20,7 +20,7 @@ like `vi` cannot be tested yet because of the missing support for some Linux sys
 limitations as following:
 
 * It supports a subset of the escape sequences supported by Linux
-* It is heavily optimized only for video modes with 32 bbp
+* It is heavily optimized for 32-bpp video modes
 * It supports only 16 colors and uses that for heavy optimizations
 * It does not support any kind of Unicode encoding
 * It supports only 8x16 and 16x32 fonts
