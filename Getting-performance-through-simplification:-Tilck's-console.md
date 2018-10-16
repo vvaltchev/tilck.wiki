@@ -5,19 +5,19 @@ approach is just to solve a *simpler* problem, when possible (and than, of cours
 write an efficient implementation for that). Someone might call that *cheating*,
 but if solving a simpler problem is *enough* to cover the use-cases of a given
 software, that approach is *definitively* **not** cheating, but actually avoiding
-any kind of over-engineering. Clearly loosing generality (and features) might be
-a huge price for general-purpose kernels like `Linux`, but for smaller-scope projects
-like `Tilck` that is perfectly acceptable.
+any kind of over-engineering. Clearly, loosing generality (and features) might be
+a huge price for general-purpose kernels like `Linux`, but for smaller-scope
+projects like `Tilck` that is perfectly acceptable.
 
 The purpose of this article is to briefly show one example of such optimization
 approach (solving a simpler problem) using Tilck's console implementation. The
 console has been designed to support Linux applications by implementing the most
 important and widely-used escape sequences.
-In this [wiki page](https://github.com/vvaltchev/tilck/wiki/Tilck-console:-supported-escape-sequences)
-you can see exactly what the console supports today. The console is be able to support
-a fair amount of `ncurses` programs even if some applications like `vi` cannot be tested
-yet because of the missing support for some Linux syscalls (like `poll()`) in the `Tilck`
-kernel. Nevertheless, we can summarize Tilck console's limitations as following:
+In this [wiki page] you can see exactly what the console supports today. The console
+is be able to support a fair amount of `ncurses` programs even if some applications
+like `vi` cannot be tested yet because of the missing support for some Linux syscalls
+(like `poll()`) in the `Tilck` kernel. Nevertheless, we can summarize Tilck console's
+limitations as following:
 
 * It supports a subset of the escape sequences supported by Linux
 * It is heavily optimized only for video modes with 32 bbp
@@ -29,6 +29,8 @@ By taking advantage of these limitations, Tilck's console has been able to get
 significantly faster than the Linux one. The test used to compare their performance
 it pretty straightforward: it just fills the screen several times with plain ASCII
 characters and measures how many CPU cycles were required to do that. Here's the code:
+
+[wiki page]: https://github.com/vvaltchev/tilck/wiki/Tilck-console:-supported-escape-sequences
 
 ```C
 void console_perf_test(void)
@@ -94,10 +96,10 @@ By running the same binary as compiled for `Tilck` (32-bit ELF, arch: i686) both
 
 ### Summarizing the avg. per-character cost (cycles)
 
- Machine/OS | Linux   | Tilck     | Ratio 
-------------|--------:|----------:|--------:
- Dell XPS   | 110327  | 10052     | 10.97 
- Lenovo     |  62037  | 16487     |  3.76
+ Machine/OS | Linux   | Tilck     | Linux/Tilck ratio 
+------------|--------:|----------:|-------------------:
+ Dell XPS   | 110327  | 10052     |        10.97 
+ Lenovo     |  62037  | 16487     |         3.76
 
 In other words, the console of `Tilck` is almost **11x faster** than the Linux
 one on the Dell machine and almost **4x faster** on the Lenovo machine according
