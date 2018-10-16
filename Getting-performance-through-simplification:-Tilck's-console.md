@@ -94,12 +94,12 @@ By running the same binary as compiled for `Tilck` (32-bit ELF, arch: i686) both
 ### Tilck (Lenovo Ideapad 700)
 [[console_perf/lenovo_tilck.jpg]]
 
-### Summarizing the avg. per-character cost (cycles)
+### In summary: the average per-character cost (cycles)
 
- Machine/OS | Linux   | Tilck     | Linux/Tilck ratio 
-------------|--------:|----------:|-------------------:
- Dell XPS   | 110327  | 10052     |        10.97 
- Lenovo     |  62037  | 16487     |         3.76
+ Machine/OS | Linux    | Tilck      | Linux/Tilck ratio 
+------------|---------:|-----------:|-------------------:
+ Dell XPS   | 110,327  | 10,052     |        10.97 
+ Lenovo     |  62,037  | 16,487     |         3.76
 
 In other words, the console of `Tilck` is almost **11x faster** than the Linux
 one on the Dell machine and almost **4x faster** on the Lenovo machine according
