@@ -26,8 +26,8 @@ explanation for each one of them.
    CSI *n* m      | SGR – Select Graphic Rendition (n = param)
    CSI s          | SCP – Save Cursor Position
    CSI u          | RCP – Restore Cursor Position
-   ESC (0 or \016 | Shift out: use alternative character set
-   ESC (B or \017 | Shift in: return to the default character set
+   ESC )0 or \016 | Shift out: use alternative character set
+   ESC )B or \017 | Shift in: return to the default character set
 
 List of supported *n* parameters for the SGR command:
 
