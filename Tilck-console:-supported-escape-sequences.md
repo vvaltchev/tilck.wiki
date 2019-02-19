@@ -26,8 +26,13 @@ explanation for each one of them.
    CSI *n* m      | SGR – Select Graphic Rendition (n = param)
    CSI s          | SCP – Save Cursor Position
    CSI u          | RCP – Restore Cursor Position
-   ESC )0 or \016 | Shift out: use alternative character set
-   ESC )B or \017 | Shift in: return to the default character set
+   CSI *n* d      | Move cursor to row *n*, same column
+   ESC (0         | Use default translation table for character set G0
+   ESC (B         | Use gfx translation table for character set G0
+   ESC )0         | Use default translation table for character set G1
+   ESC )B         | Use gfx translation table for character set G1
+   \016           | Shift-out: switch to character set G1
+   \017           | Shift-in: switch to character set G0 (default)
 
 List of supported *n* parameters for the SGR command:
 
