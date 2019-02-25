@@ -27,6 +27,7 @@ explanation for each one of them.
    CSI s          | SCP – Save Cursor Position
    CSI u          | RCP – Restore Cursor Position
    CSI *n* d      | Move cursor to row *n*, same column
+   CSI *n* `      | Move cursor to column *n*, same row
    ESC (0         | Use default translation table for character set G0
    ESC (B         | Use gfx translation table for character set G0
    ESC )0         | Use default translation table for character set G1
@@ -39,6 +40,7 @@ List of supported *n* parameters for the SGR command:
   n   | Meaning
 -----:|------------------------------------------ 
   0   | Reset attributes
+  1   | Bright/Bold
   7   | Reverse video (swap fg/bg colors)
  30   | Set foreground color: black
  31   | Set foreground color: red
