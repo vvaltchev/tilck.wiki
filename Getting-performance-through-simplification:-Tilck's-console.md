@@ -41,20 +41,22 @@ void console_perf_test(void)
    const int iters = 10;
    struct winsize w;
    char *buf;
+   ssize_t r, tot, written;
 
    if (ioctl(1, TIOCGWINSZ, &w) != 0) {
       perror("ioctl() failed");
       return;
    }
 
-   buf = malloc(w.ws_row * w.ws_col);
+   tot = w.ws_row * w.ws_col;
+   buf = malloc(tot);
 
    if (!buf) {
       fprintf(stderr, "Out of memory\n");
       return;
    }
 
-   for (int i = 0; i < w.ws_row * w.ws_col; i++) {
+   for (int i = 0; i < tot; i++) {
       buf[i] = letters[i % (sizeof(letters) - 1)];
    }
 
@@ -63,7 +65,15 @@ void console_perf_test(void)
    uint64_t start = RDTSC();
 
    for (int i = 0; i < iters; i++) {
-      write(1, buf, w.ws_row * w.ws_col);
+      for (r = 0, written = 0; written < tot; written += r) {
+
+         r = write(1, buf + written, tot - written);
+
+         if (r < 0) {
+            perror("write() failed");
+            return;
+         }
+      }
    }
 
    uint64_t end = RDTSC();
@@ -82,7 +92,12 @@ but it can be built easily outside of project's build system:
 $ gcc tilck/usermode_apps/termtest.c -o termtest
 ```
 
-By running the same binary as compiled for `Tilck` (32-bit ELF, arch: i686) both on
+The perf test can be run this way:
+```
+$ ./termtest -p
+```
+
+By running the same `termtest` binary as compiled for `Tilck` (32-bit ELF, arch: i686) both on
 `Linux` and on two machines, we got the following results:
 
 ### Linux (Dell XPS 13" 9360)
