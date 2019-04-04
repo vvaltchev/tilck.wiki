@@ -89,7 +89,7 @@ void console_perf_test(void)
 This function is part of the [termtest] userapp, which is built with `Tilck` itself,
 but it can be built easily outside of project's build system:
 ```
-$ gcc tilck/usermode_apps/termtest.c -o termtest
+$ gcc tilck/userapps/termtest.c -o termtest
 ```
 
 The perf test can be run this way:
