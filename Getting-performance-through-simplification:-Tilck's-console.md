@@ -42,12 +42,15 @@ void console_perf_test(void)
    struct winsize w;
    char *buf;
 
-   ioctl(1, TIOCGWINSZ, &w);
+   if (ioctl(1, TIOCGWINSZ, &w) != 0) {
+      perror("ioctl() failed");
+      return;
+   }
 
    buf = malloc(w.ws_row * w.ws_col);
 
    if (!buf) {
-      printf("Out of memory\n");
+      fprintf(stderr, "Out of memory\n");
       return;
    }
 
@@ -64,7 +67,7 @@ void console_perf_test(void)
    }
 
    uint64_t end = RDTSC();
-   unsigned long long c = (end - start) / iters;
+   uint64_t c = (end - start) / iters;
 
    printf("Term size: %d rows x %d cols\n", w.ws_row, w.ws_col);
    printf("Screen redraw:       %10llu cycles\n", c);
