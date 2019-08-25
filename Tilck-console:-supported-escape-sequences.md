@@ -34,6 +34,8 @@ explanation for each one of them.
    ESC )B         | Use gfx translation table for character set G1
    \016           | Shift-out: switch to character set G1
    \017           | Shift-in: switch to character set G0 (default)
+   CSI ? 25 h     | DECTCEM Shows the cursor
+   CSI ? 25 l     | DECTCEM Hides the cursor
 
 List of supported *n* parameters for the SGR command:
 
