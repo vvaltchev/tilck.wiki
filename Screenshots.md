@@ -37,7 +37,7 @@ hardware as well as on hypervisors.
 
 ***
 
-## Screenshots of Tilck's debug panel
+## Tilck's debug panel
 
 ![Debug panel: options](http://vvaltchev.github.io/tilck_imgs/dp1.png)
 
