@@ -1,5 +1,3 @@
-# Screenshots
-
 ![Tilck's first screen with devshell's help](http://vvaltchev.github.io/tilck_imgs/screen1.png)
 
 Tilck's first screen with devshell's help message.
