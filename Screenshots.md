@@ -39,24 +39,24 @@ hardware as well as on hypervisors.
 
 ## Screenshots of Tilck's debug panel
 
-[http://vvaltchev.github.io/tilck_imgs/dp1.png](Debug panel: options)
+![Debug panel: options](http://vvaltchev.github.io/tilck_imgs/dp1.png)
 
 Debug panel: options
 
 ***
 
-[http://vvaltchev.github.io/tilck_imgs/dp2.png](Debug panel: memory map)
+![Debug panel: memory map](http://vvaltchev.github.io/tilck_imgs/dp2.png)
 
 Debug panel: memory map
 
 ***
 
-[http://vvaltchev.github.io/tilck_imgs/dp3.png](Debug panel: kmalloc heaps)
+![Debug panel: kmalloc heaps](http://vvaltchev.github.io/tilck_imgs/dp3.png)
 
 Debug panel: kmalloc heaps
 
 ***
 
-[http://vvaltchev.github.io/tilck_imgs/dp4.png](Debug panel: tasks)
+![Debug panel: tasks](http://vvaltchev.github.io/tilck_imgs/dp4.png)
 
 Debug panel: tasks
