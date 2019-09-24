@@ -36,6 +36,8 @@ explanation for each one of them.
    \017           | Shift-in: switch to character set G0 (default)
    CSI ? 25 h     | DECTCEM Shows the cursor
    CSI ? 25 l     | DECTCEM Hides the cursor
+   ESC D          | IND - Linefeed
+   ESC M          | RI - Reverse linefeed
 
 List of supported *n* parameters for the SGR command:
 
