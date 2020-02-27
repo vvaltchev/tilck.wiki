@@ -12,15 +12,6 @@ Tilck's contents in / and in /bin, showing the symlinks to busybox.
 
 ***
 
-![Tilck running ASH](http://vvaltchev.github.io/tilck_imgs/screen3.png)
-
-Tilck running `ASH`, showing the environment variables and the contents of /dev.
-NOTE: `ash` complains that the job control cannot be turned on: that's because
-Tilck does not support yet process groups and sessions. At some point such features
-will be implemented.
-
-***
-
 ![Tilck running VI](http://vvaltchev.github.io/tilck_imgs/screen4.png)
 
 Tilck running BusyBox's `vi`. The file opened for editing is the `start` script.
