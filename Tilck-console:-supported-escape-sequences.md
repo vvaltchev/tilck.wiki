@@ -1,3 +1,4 @@
+**NOTE**: the following list is **not** up-to-date.
 
 The table below contains the list of the escape sequences currently
 supported by Tilck's console. It's a strict subset of the sequences
