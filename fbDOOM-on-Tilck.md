@@ -1,6 +1,5 @@
 ![fbDOOM on Tilck](http://vvaltchev.github.io/tilck_imgs/v2/screenshots/doom01.png)
 ![fbDOOM on Tilck](http://vvaltchev.github.io/tilck_imgs/v2/screenshots/doom02.png)
-![fbDOOM on Tilck](http://vvaltchev.github.io/tilck_imgs/v2/screenshots/doom03.png)
 
 The famous port of DOOM for the Linux framebuffer, runs smoothly on Tilck.
 In order to try it, first run:
