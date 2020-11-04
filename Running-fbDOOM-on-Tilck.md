@@ -1,6 +1,6 @@
-# Running fbDOOM on Tilck
-
 ![fbDOOM on Tilck](http://vvaltchev.github.io/tilck_imgs/v2/screenshots/doom01.png)
+![fbDOOM on Tilck](http://vvaltchev.github.io/tilck_imgs/v2/screenshots/doom02.png)
+![fbDOOM on Tilck](http://vvaltchev.github.io/tilck_imgs/v2/screenshots/doom03.png)
 
 The famous port of DOOM for the Linux framebuffer, runs smoothly on Tilck.
 In order to try it, first run:
@@ -27,8 +27,7 @@ make rem
 Which is just a shortcut for:
 
 ```
-rm -rf ./build/fatpart ./build/tilck.img
-make
+rm -rf ./build/fatpart ./build/tilck.img; make rem
 ```
 
 **NOTE**: the `build_toolchain` script just downloads the `Freedoom` WAD files,
