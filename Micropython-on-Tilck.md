@@ -1,5 +1,3 @@
-![micropython on Tilck](http://vvaltchev.github.io/tilck_imgs/v2/screenshots/micropython.png)
-
 The UNIX port of the micropython runs smoothly on Tilck as well.
 In order to build it, run:
 
@@ -19,3 +17,5 @@ And finally, rebuild Tilck's image with:
 ```
 make rem
 ```
+
+![micropython on Tilck](http://vvaltchev.github.io/tilck_imgs/v2/screenshots/micropython.png)
