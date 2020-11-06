@@ -10,5 +10,5 @@ Of course, re-running `./scripts/cmake_run` and then `make rem` is mandatory aft
 that in order to update the CMake project and to rebuild the image.
 
 ![tfblib examples](http://vvaltchev.github.io/tilck_imgs/v2/tetris02.png)
-![tfblib examples](http://vvaltchev.github.io/tilck_imgs/v2/drawing03.png)
+![tfblib examples](http://vvaltchev.github.io/tilck_imgs/v2/drawing02.png)
 ![tfblib examples](http://vvaltchev.github.io/tilck_imgs/v2/drawing01.png)
