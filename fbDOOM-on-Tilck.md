@@ -16,7 +16,7 @@ And then re-configure the CMake project by enabling the EXTRA_FBDOOM flag this w
 It makes the scripts generating the `initrd` to install `fbDOOM` in the image
 as well.
 
-Finally, rebuild Tilck's image by running in project's main directory:
+Finally, rebuild Tilck's image by running:
 
 ```
 make rem
