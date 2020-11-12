@@ -16,5 +16,5 @@ Also, you can take a look at some Tilck-specific features:
 * [Tilck's sysfs](https://github.com/vvaltchev/tilck/wiki/Tilck's-sysfs)
 * [Tilck's debugpanel](https://github.com/vvaltchev/tilck/wiki/Tilck's-debugpanel)
 
-Finally, you check the list of supported Linux syscalls in [this document](https://github.com/vvaltchev/tilck/blob/master/docs/syscalls.md).
+Finally, you can check the list of supported Linux syscalls in [this document](https://github.com/vvaltchev/tilck/blob/master/docs/syscalls.md).
 
