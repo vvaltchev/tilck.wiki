@@ -1,5 +1,3 @@
-## Welcome to the Tilck's wiki!
-
 #### Documentation
 
 Check Tilck's HOWTOs and documentation in `docs/`:
