@@ -4,6 +4,7 @@ Check Tilck's HOWTOs and documentation in `docs/`:
 
    * [Building](https://github.com/vvaltchev/tilck/blob/master/docs/building.md)
    * [Testing](https://github.com/vvaltchev/tilck/blob/master/docs/testing.md)
+   * [Debugging](https://github.com/vvaltchev/tilck/blob/master/docs/debugging.md)
    * [Syscalls](https://github.com/vvaltchev/tilck/blob/master/docs/syscalls.md)
    * [Coverage](https://github.com/vvaltchev/tilck/blob/master/docs/coverage.md)
 
