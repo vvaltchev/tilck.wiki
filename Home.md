@@ -1,4 +1,12 @@
-#### Documentation
+### Presentation video
+
+<p align="center">
+  <a href="https://youtu.be/Ce1pMlZO_mI" target="_blank">
+    [[imgs/tilck_video_screenshot.png]]
+  </a>
+</p>
+
+### Documentation
 
 Check Tilck's HOWTOs and documentation in `docs/`:
 
@@ -8,7 +16,7 @@ Check Tilck's HOWTOs and documentation in `docs/`:
    * [Syscalls](https://github.com/vvaltchev/tilck/blob/master/docs/syscalls.md)
    * [Coverage](https://github.com/vvaltchev/tilck/blob/master/docs/coverage.md)
 
-#### Screenshots
+### Screenshots
 
 You can get a rough idea of what Tilck can do by taking a look at the
 list of Linux programs supported that it can run. Note: all of them
