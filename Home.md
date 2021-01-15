@@ -1,7 +1,7 @@
 ### Presentation video
 
 <p align="center">
-  <a href="https://youtu.be/Ce1pMlZO_mI" target="_blank">
+  <a href="https://youtu.be/Ce1pMlZO_mI">
     [[imgs/tilck_video_screenshot.png]]
   </a>
 </p>
