@@ -25,7 +25,7 @@ make rem
 Which is just a shortcut for:
 
 ```
-rm -rf ./build/fatpart ./build/tilck.img; make rem
+rm -rf ./build/fatpart ./build/tilck.img; make
 ```
 
 **NOTE**: the `build_toolchain` script just downloads the `Freedoom` WAD files,
