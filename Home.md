@@ -6,6 +6,9 @@
   </a>
 </p>
 
+### Kernel Recipes 2022 tech-talk with live demo
+https://youtu.be/tI0nnfuHsGs
+
 ### Documentation
 
 Check Tilck's HOWTOs and documentation in `docs/`:
