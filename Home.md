@@ -1,6 +1,6 @@
 ### Presentation video
 
-<p align="center">
+<p align="left">
   <a href="https://youtu.be/Ce1pMlZO_mI">
     [[imgs/tilck_video_screenshot.png]]
   </a>
@@ -8,7 +8,7 @@
 
 ### Kernel Recipes 2022 tech-talk with live demo
 
-<p align="center">
+<p align="left">
   <a href="https://youtu.be/tI0nnfuHsGs">
     [[imgs/tilck_kr2022.png]]
   </a>
