@@ -7,7 +7,13 @@
 </p>
 
 ### Kernel Recipes 2022 tech-talk with live demo
-https://youtu.be/tI0nnfuHsGs
+
+<p align="center">
+  <a href="https://youtu.be/tI0nnfuHsGs">
+    [[imgs/tilck_kr2022.png]]
+  </a>
+</p>
+
 
 ### Documentation
 
