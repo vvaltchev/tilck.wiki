@@ -10,7 +10,7 @@
 
 <p align="left">
   <a href="https://youtu.be/tI0nnfuHsGs">
-    <img src="imgs/tilck_kr2022.png" width=854>
+    [[imgs/tilck_kr2022.png]]
   </a>
 </p>
 
