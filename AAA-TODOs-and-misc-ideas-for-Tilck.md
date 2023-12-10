@@ -30,11 +30,12 @@ person, a simple or medium task might be perceived subjectively as difficult.
 | Implement the getrusage() syscall                     | 1  | 2  | not started | kernel      |
 | Add support for kernel function hot-patching          | 2  | 5  | not started | kernel      |
 | Write a few tests taking advantage of hot-patching    | 2  | 3  | not started | sys tests   |
+| Design and implement utils to test corner cases       | 2  | 2  | not started | sys tests   |
 | Write unit tests for the console ANSI sequences       | 3  | 2  | not started | unit tests  |
+| Use QEMU's QMP instead of the human monitor for tests | 4  | 4  | not started | test infra  |
 | Make Tilck work with the GCC 10.3.0 & MUSL 1.2.2      | 2  | 7  | not started | kernel      |
 | Make the latest VIM run on Tilck                      | 3  | 7  | not started | kernel      |
 | Support SIGTTIN and SIGTTOU for job control           | 3  | 7  | not started | kernel      |
-| Use QEMU's QMP instead of the human monitor for tests | 4  | 4  | not started | test infra  |
 | Add support for dynamic linking                       | 3  | 8  | not started | kernel      |
 | Add support for IDE disks                             | 3  | 6  | not started | kernel      |
 | Add support for SATA disks                            | 6  | 8  | not started | kernel      |
