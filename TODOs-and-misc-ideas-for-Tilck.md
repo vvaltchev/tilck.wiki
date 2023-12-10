@@ -1,7 +1,6 @@
 This is an informal list of TODOs and nice ideas for the Tilck project.
 
-Legend
-----------
+**Legend**
 * S = Size (1-10)
 * C = Complexity (1-10)
 
