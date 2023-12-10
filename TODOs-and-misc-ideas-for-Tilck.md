@@ -8,6 +8,8 @@ This is an informal list of TODOs and nice ideas for the Tilck project.
 | -------------------------------------------------- | -- | -- | ----------- |
 | Make Tilck work on x86-64                          | 10 | 10 | in progress |
 | Write unit tests for the console ANSI sequences    | 3  | 2  | not started |
+| Make Tilck work with the GCC 10.3.0 & MUSL 1.2.2   | 2  | 7  | not started |
+| Make the latest VIM run on Tilck                   | 3  | 7  | not started |
 | Add support for SMBIOS table                       | 2  | 3  | not started |
 | Add support for kernel function hot-patching       | 3  | 5  | not started |
 | Add support for IDE disks                          | 4  | 6  | not started |
