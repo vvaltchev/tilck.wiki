@@ -39,7 +39,7 @@ can be downloaded using its `build_toolchain` script.
 * [Micropython](https://github.com/vvaltchev/tilck/wiki/Micropython-on-Tilck)
 * [Lua](https://github.com/vvaltchev/tilck/wiki/Lua-on-Tilck)
 * [TinyCC](https://github.com/vvaltchev/tilck/wiki/TinyCC-on-Tilck)
-* [Framebuffer apps](https://github.com/vvaltchev/tilck/wiki/Tfblib-(Tiny-Framebuffer-Library)-examples-on-Tilck)
+* [Framebuffer apps](https://github.com/vvaltchev/tilck/wiki/Tfblib-examples-on-Tilck)
 
 Also, you can take a look at some Tilck-specific features:
 * [Tilck's sysfs](https://github.com/vvaltchev/tilck/wiki/Tilck's-sysfs)
