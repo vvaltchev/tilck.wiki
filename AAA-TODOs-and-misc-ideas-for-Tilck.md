@@ -34,6 +34,7 @@ person, a simple or medium task might be perceived subjectively as difficult.
 | Write unit tests for the console ANSI sequences       | 3  | 2  | not started | unit tests  |
 | Use QEMU's QMP instead of the human monitor for tests | 4  | 4  | not started | test infra  |
 | Make Tilck work with the GCC 10.3.0 & MUSL 1.2.2      | 2  | 7  | not started | kernel      |
+| Implement CoW of page tables for faster fork()        | 3  | 8  | not started | kernel      |
 | Make the latest VIM run on Tilck                      | 3  | 7  | not started | kernel      |
 | Support SIGTTIN and SIGTTOU for job control           | 3  | 7  | not started | kernel      |
 | Add support for dynamic linking                       | 3  | 8  | not started | kernel      |
