@@ -27,13 +27,10 @@ person, a simple or medium task might be perceived subjectively as difficult.
 | ----------------------------------------------------  | -- | -- | ----------- | ----------- |
 | Make Tilck work on x86-64                             | 10 | 10 | in progress | everything  |
 | Add support for SMBIOS table                          | 2  | 3  | not started | kernel      |
-| Implement the getrusage() syscall                     | 1  | 2  | not started | kernel      |
-| Add support for kernel function hot-patching          | 2  | 5  | not started | kernel      |
-| Write a few tests taking advantage of hot-patching    | 2  | 3  | not started | sys tests   |
 | Design and implement utils to test corner cases       | 2  | 2  | not started | sys tests   |
 | Write unit tests for the console ANSI sequences       | 3  | 2  | not started | unit tests  |
 | Use QEMU's QMP instead of the human monitor for tests | 4  | 4  | not started | test infra  |
-| Make Tilck work with the GCC 10.3.0 & MUSL 1.2.2      | 2  | 7  | not started | kernel      |
+| Implement sys_statx() in Tilck                        | 2  | 3  | not started | kernel      |
 | Implement CoW of page tables for faster fork()        | 3  | 8  | not started | kernel      |
 | Make the latest VIM run on Tilck                      | 3  | 7  | not started | kernel      |
 | Support SIGTTIN and SIGTTOU for job control           | 3  | 7  | not started | kernel      |
@@ -47,7 +44,6 @@ person, a simple or medium task might be perceived subjectively as difficult.
 | Write a minimal driver for a network device (e1000)   | 5  | 8  | not started | kernel      |
 | Introduce abstractions and syscalls for networking    | 8  | 8  | not started | kernel      |
 | Make Tilck run on AARCH64 (Raspberry PI)              | 10 | 10 | not started | everything  |
-| Make Tilck run on RISC V                              | 10 | 10 | not started | everything  |
 
 
 
