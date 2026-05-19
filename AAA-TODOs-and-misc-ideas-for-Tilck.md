@@ -27,7 +27,7 @@ person, a simple or medium task might be perceived subjectively as difficult.
 | ----------------------------------------------------  | -- | -- | ----------- | ----------- |
 | Make Tilck work on x86-64                             | 10 | 10 | in progress | everything  |
 | Add support for SMBIOS table                          | 2  | 3  | not started | kernel      |
-| Design and implement utils to test corner cases       | 2  | 2  | not started | sys tests   |
+| Design and implement utils to test corner cases       | 2  | 2  | **done**    | sys tests   |
 | Write unit tests for the console ANSI sequences       | 3  | 2  | not started | unit tests  |
 | Use QEMU's QMP instead of the human monitor for tests | 4  | 4  | not started | test infra  |
 | Implement sys_statx() in Tilck                        | 2  | 3  | not started | kernel      |
